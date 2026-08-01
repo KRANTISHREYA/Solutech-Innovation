@@ -1,0 +1,17 @@
+.refund-policy {
+  background-color: #fff;
+  padding: 40px 20px;
+}
+
+.refund-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.8;
+  color: #4a4a4a;
+}
+
+.refund-container p {
+  margin-bottom: 20px;
+}

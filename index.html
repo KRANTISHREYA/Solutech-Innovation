@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Solutech</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Swiper CSS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+  <!-- AOS Library for animations -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="new-navbar" data-aos="fade-down">
+  <div class="nav-container spaced-layout">
+    <div class="nav-logo" style="display: flex; gap: 6px; align-items: center;">
+      <img src="images/logo4.png" alt="Solutech Logo" class="logo-icon">
+    </div>
+    <nav class="nav-links nav-even">
+      <a href="index.html">Home</a>
+        <a href="about.html" class="active">About</a>
+        <a href="courses.html">Courses</a>
+        <a href="careers.html">Careers</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+  <!-- HOME SECTION -->
+  <!-- HOME SECTION -->
+<section id="home">
+  <div class="home-row" style="padding:50px">
+    <div class="home-col-1" data-aos="fade-right" data-aos-duration="1200">
+      <p class="home-subtitle">UNLEASH YOUR POTENTIAL</p>
+      <div id="t2">Upskill for Tomorrow's Career Today</div>
+      <p class="home-description">
+        Gain in-demand skills with expert-led courses<br>
+        Stand out in the job market and get to success<br>
+        Be a change to society and lead the country.
+      </p>
+      <a href="contact.html">
+  <button class="home-btn">GET STARTED</button>
+</a>
+    </div>
+
+    <div class="home-col-2" data-aos="fade-left" data-aos-duration="1200">
+      <form id="leadForm">
+        <label id="text">Get Started on Your Career Track</label>
+        <label for="fullName">Full Name</label>
+        <input type="text" id="fullName" name="f_name" required>
+        <label for="leadEmail">Email</label>
+        <input type="email" id="leadEmail" name="email" required>
+        <label for="mobile">Mobile Number</label>
+        <input type="tel" id="mobile" name="number" required>
+        <label for="interest">Course Of Interest</label>
+        <select id="interest" name="interest" required>
+          <option value="">-- Select --</option>
+          <option value="Artificial Intelligence">Artificial Intelligence</option>
+          <option value="Web Development">Web Development</option>
+          <option value="Java Programming">Java Programming</option>
+          <option value="Internet Of Things">Internet of Things</option>
+          <option value="Construction Planning and Management">Construction Planning and Management</option>
+          <option value="Cloud Computing">Cloud Computing</option>
+          <option value="Python">Python</option>
+          <option value="AWS">AWS</option>
+          <option value="Sales Force">Sales Force</option>
+          <option value="Data Science">Data Science</option>
+          <option value="Cyber Security">Cyber Security</option>
+          <option value="Food Science and Technology">Food Science and Technology</option>
+          <option value="Nano Technology">Nano Technology</option>
+          <option value="VLSI">VLSI</option>
+          <option value="UI/UX">UI/UX</option>
+          <option value="My Sql">My Sql</option>
+          <option value="Molecular Biology">Molecular Biology</option>
+          <option value="Graphic Designing">Graphic Designing</option>
+          <option value="Genetic Engineering">Genetic Engineering</option>
+          <option value="Data Analytics">Data Analytics</option>
+          <option value="Marketing">Marketing</option>
+          <option value="Digital Marketing">Digital Marketing</option>
+          <option value="Finance">Finance</option>
+          <option value="Stock Market">Stock Market</option>
+          <option value="Robotics">Robotics</option>
+          <option value="Android App Development">Android App Development</option>
+          <option value="Hybrid Electric Vehicles">Hybrid Electric Vehicles</option>
+          <option value="Auto CAD">Auto CAD</option>
+          <option value="Micro Biology">Micro Biology</option>
+          <option value="Embedded Systems">Embedded Systems</option>
+          <option value="Machine Learning">Machine Learning</option>
+          <option value="Human Resources">Human Resources</option>
+          <option value="Chat GPT">Chat GPT</option>
+        </select>
+        <button class="form-btn" type="submit">Request Free Consultation</button>
+      </form>
+    </div>
+  </div>
+</section>
+<section class="hero">
+  <div class="left">
+    <div class="orange-bg"></div>
+    
+    <!-- 👇 Add ID for JS observer and class for animation -->
+    <img src="images/student.png" alt="Student" class="student-img animate-on-scroll" id="studentImage"/>
+
+    <div class="student-counter">
+      <h2><span id="counter">0</span>k+</h2>
+      <p>Happy Student</p>
+    </div>
+  </div>
+
+  <div class="right">
+    <h4 class="intro">INTRODUCTION</h4>
+    <h1>Welcome to Our Solutech Innovation and Solutions</h1>
+    <p>
+      At Solutech Innovation and Solutions, we are dedicated to transforming education by offering high-quality online courses that equip learners with the skills they need to succeed.
+    </p>
+    <p>
+      Our platform is designed to provide a personalized, flexible, and practical learning experience, ensuring that students and professionals can achieve their career goals efficiently.
+    </p>
+    <div class="features">
+      <div class="feature blue">
+        <img src="images/it.png" alt="IT Courses"/>
+        <span>IT Courses</span>
+      </div>
+      <div class="feature light-blue">
+        <img src="images/practical.png" alt="Practical Learning"/>
+        <span>Practical Learning</span>
+      </div>
+      <div class="feature orange">
+        <img src="images/growth.png" alt="Career Growth"/>
+        <span>Career Growth</span>
+      </div>
+      <div class="feature dark-blue">
+        <img src="images/Industry.png" alt="Industry Experts"/>
+        <span>Industry Experts</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="highlights-section">
+  <div class="highlight-card">
+    <img src="images/yearofedu.png" alt="Education Icon" class="highlight-icon">
+    <div>
+      <h2 data-target="49">49+</h2>
+      <p>Year of Educational</p>
+    </div>
+  </div>
+
+  <div class="highlight-card">
+    <img src="images/expertfaculty.png" alt="Faculty Icon" class="highlight-icon">
+    <div>
+      <h2 data-target="500">500+</h2>
+      <p>Expert Faculty Members</p>
+    </div>
+  </div>
+
+  <div class="highlight-card">
+    <img src="images/patnership.png" alt="Partnership Icon" class="highlight-icon">
+    <div>
+      <h2 data-target="39">39+</h2>
+      <p>Partnerships & Collaborations</p>
+    </div>
+  </div>
+</section>
+
+<section class="vision-mission-section">
+  <div class="overlay">
+    <h2>Our Vision & Mission</h2>
+    <p>At Solutech Innovation and Solutions, we envision a future where quality education is accessible to everyone, regardless of location or background.</p>
+
+    <div class="cards-container">
+      <div class="card-box" id="visionCard">
+        <button class="card-title">Our Vision</button>
+        <p>
+          Empowering minds, one course at a time. At Solutech Innovation and Solutions, we are redefining the way people learn by offering live, interactive courses that make education accessible, engaging, and impactful.
+        </p>
+      </div>
+
+      <div class="card-box" id="missionCard">
+        <button class="card-title">Our Mission</button>
+        <p>
+          Our mission is clear: to connect passionate educators with eager learners, creating a community where knowledge thrives. Join us to explore a world of endless learning possibilities. Pursue your dreams with Solutech Innovation and Solutions—where education meets innovation.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- COURSES SECTION -->
+<section class="courses-section">
+  <h2 class="section-title">Our Courses</h2>
+
+  <div class="swiper courses-swiper">
+    <div class="swiper-wrapper">
+      <!-- Slide 1 -->
+      <div class="swiper-slide course-card">
+        <img src="images/AI.png" alt="Artificial Intelligence" />
+        <h3>Artificial Intelligence</h3>
+        <p>Learn to build intelligent systems that mimic human decision-making.</p>
+      </div>
+      <!-- Slide 2 -->
+      <div class="swiper-slide course-card">
+        <img src="images/ethical hacking.png" alt="Ethical Hacking" />
+        <h3>Ethical Hacking</h3>
+        <p>Master penetration testing and secure networks ethically.</p>
+      </div>
+      <!-- Slide 3 -->
+      <div class="swiper-slide course-card">
+        <img src="images/webdevelopment.png" alt="Web Development" />
+        <h3>Web Development</h3>
+        <p>Design and develop responsive websites using modern tools.</p>
+      </div>
+      <!-- Slide 4 -->
+      <div class="swiper-slide course-card">
+        <img src="images/data science.png" alt="Data Science" />
+        <h3>Data Science</h3>
+        <p>Analyze data to gain insights and drive business decisions.</p>
+      </div>
+    </div>
+
+    <!-- Pagination dots -->
+    <div class="swiper-pagination"></div>
+  </div>
+
+  <!-- View Courses Button -->
+  <div class="view-courses-btn-container" style="text-align: center; margin-top: 30px;">
+    <a href="courses.html" class="view-courses-btn" style="padding: 10px 20px; background-color: #007bff; color: white; text-decoration: none; border-radius: 5px; font-weight: bold;">
+      View Courses
+    </a>
+  </div>
+</section>
+
+
+  <!-- PROMO SECTION
+<section id="promo" class="promo-section" data-aos="zoom-in">
+  <div class="promo-container">
+    <div class="promo-content">
+      <p class="promo-subtitle">Flash Sale On Now!</p>
+      <h2 class="promo-title">Up to 50% OFF<br></h2>
+      <p class="promo-text">
+Enroll in one or more courses today and unlock unbeatable discounts. Upgrade your skills and boost your career with our expert-led programs — don’t miss out, offer ends soon!      </p>
+      <a href="#courses" class="promo-btn">VIEW COURSES</a>
+    </div>
+  </div>
+</section>
+--->
+<!-- INFO CARDS SECTION 
+<section id="info-cards" class="info-cards-section" data-aos="fade-up">
+  <div class="cards-container">-->
+    <!-- Card 1 
+    <div class="info-card dark-card">
+      <h3>Weekly 1:1 Mentorship</h3>
+      <p>
+        At Solutech Innovation and Solutions, we believe that mentorship is key to success. That’s why we offer weekly one-on-one mentorship sessions with our expert instructors. These sessions are designed to provide personalized guidance and support, helping you to achieve your goals and reach your full potential.
+      </p>
+      <div class="card-image">
+        <img src="https://static.vecteezy.com/system/resources/previews/025/216/286/original/3d-cartoon-character-of-teacher-explaining-lesson-in-classroom-with-group-of-students-ai-generated-png.png" alt="">
+      </div>
+    </div>
+  -->
+    <!-- Card 2 
+    <div class="info-card light-card">
+      <h3>Crack Inside Sales</h3>
+      <p>
+        Join our daily live classes at Solutech Innovation and Solutions and take your career to the next level. Our experienced instructors will guide you through our executive management certification program, providing you with the skills and knowledge you need to succeed.
+      </p>
+      <div class="card-icons">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png" alt="JS">
+        <img src="data:image/png;base64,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" alt="Node.js">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/9/93/Amazon_Web_Services_Logo.svg" alt="AWS"> -->
+        <!-- add more icons if you like 
+      </div>
+    </div>
+  </div>
+</section>
+-->
+
+<!-- Testimonials section-->
+ 
+<section class="testimonials-section">
+  <div class="testimonials-container">
+    <h2 class="testimonials-title">What Our <span>Learners</span> Say</h2>
+
+    <div class="testimonial-slider">
+      <div class="testimonial-slide active">
+        <p class="testimonial-text">“This platform exceeded my expectations. The course was well-structured and the support team was always there to help.”</p>
+        <div class="testimonial-author">
+          <img src="https://i.pravatar.cc/45?img=1" alt="user">
+          <div class="author-info">
+            <span class="author-name">Rahul Sharma</span>
+            <span class="author-rating">★★★★★</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-slide">
+        <p class="testimonial-text">“A top-notch learning experience. The hands-on projects really helped me master new skills quickly.”</p>
+        <div class="testimonial-author">
+          <img src="https://i.pravatar.cc/45?img=2" alt="user">
+          <div class="author-info">
+            <span class="author-name">Anjali Verma</span>
+            <span class="author-rating">★★★★★</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-slide">
+        <p class="testimonial-text">“I recommend this to anyone serious about upgrading their career. The teaching style is very engaging.”</p>
+        <div class="testimonial-author">
+          <img src="https://i.pravatar.cc/45?img=3" alt="user">
+          <div class="author-info">
+            <span class="author-name">Suresh Patil</span>
+            <span class="author-rating">★★★★☆</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-slide">
+        <p class="testimonial-text">“A must for professionals aiming to upgrade their skills. The teaching style keeps you hooked throughout.”</p>
+        <div class="testimonial-author">
+          <img src="https://i.pravatar.cc/45?img=3" alt="user">
+          <div class="author-info">
+            <span class="author-name">Raina Rao</span>
+            <span class="author-rating">★★★★☆</span>
+          </div>
+        </div>
+      </div>
+
+      <button class="testimonial-btn prev">←</button>
+      <button class="testimonial-btn next">→</button>
+    </div>
+  </div>
+</section>
+
+
+<!-- OFFERINGS SECTION -->
+<section id="offerings" class="offerings-section" data-aos="fade-up">
+  <div class="offerings-container">
+    <h2 class="offerings-title">Our <span>Offerings</span></h2>
+    <p class="offerings-subtitle">Certification Programs in Executive Management</p>
+
+    <div class="offerings-grid">
+
+      <div class="offering-card">
+        <div class="offering-card-inner">
+          <div class="offering-card-front gradient1">
+            <h3>Placement Oriented Program</h3>
+          </div>
+          <div class="offering-card-back gradient1">
+            <ul>
+              <li>Placement Assistance</li>
+              <li>Mentor Guidance</li>
+              <li>Soft skill development</li>
+              <li>100+ Partner company</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="offering-card">
+        <div class="offering-card-inner">
+          <div class="offering-card-front gradient2">
+            <h3>Daily Live & Online Classes</h3>
+          </div>
+          <div class="offering-card-back gradient2">
+            <ul>
+              <li>Live Classes and Q&A Sessions</li>
+              <li>Evaluation after Each Module</li>
+              <li>Recorded video available</li>
+              <li>Interactions with Instructors & Mentors</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="offering-card">
+        <div class="offering-card-inner">
+          <div class="offering-card-front gradient3">
+            <h3>CV Building & Job Preparation</h3>
+          </div>
+          <div class="offering-card-back gradient3">
+            <ul>
+              <li>Communication Training</li>
+              <li>Resume Building</li>
+              <li>Mock Interviews</li>
+              <li>Personalized Feedback</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="offering-card">
+        <div class="offering-card-inner">
+          <div class="offering-card-front gradient4">
+            <h3>6 Month Extensive Program</h3>
+          </div>
+          <div class="offering-card-back gradient4">
+            <ul>
+              <li>Rigorous Curriculum</li>
+              <li>1:1 Mentor Sessions</li>
+              <li>Projects & Assignments</li>
+              <li>Dedicated Support</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER SECTION -->
+<footer class="site-footer" data-aos="fade-up">
+  <div class="footer-container">
+    <!-- Logo + About -->
+    <div class="footer-about">
+      <img src="images/logo4.png" alt="Solutech Logo" class="footer-logo-img">
+      <p>
+        Study hard what interests you the most in the most undisciplined, irreverent and original manner possible.
+      </p>
+    </div>
+
+    <!-- Links + Contact -->
+    <div class="footer-columns">
+      <div class="footer-column">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="terms.html">Terms and Conditions</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="refund.html">Refund Policy</a></li>
+        </ul>
+      </div>
+      <div class="footer-column contact-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+918618720980"><strong>+91 86187 20980</strong></a></li>
+          <li><a href="mailto:support@solutechinnovation.in">support@solutechinnovation.in</a></li>
+          <li>
+            22nd Main Rd, Marenahalli, 2nd Phase,<br>
+            J. P. Nagar, Bengaluru, Karnataka 560041
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>Copyright © 2025 <strong>Solutech</strong>. All rights reserved.</p>
+    <p>
+      Developed by <a href="https://mopuri.com/" target="_blank" rel="noopener noreferrer">Mopuri Business Solutions</a>
+    </p>
+  </div>
+</footer>
+</footer>
+<!-- WhatsApp Button -->
+  <a href="https://wa.me/8618720980" class="whatsapp-float" target="_blank" title="Chat on WhatsApp">
+    <img src="https://img.icons8.com/ios-filled/50/25D366/whatsapp.png" alt="WhatsApp" />
+  </a>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true,
+      easing: 'ease-out-cubic',
+    });
+  </script>
+  <script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({
+    once: true,         // Animate only once
+    offset: 100,        // Trigger when 100px from viewport
+    duration: 1200,     // Animation duration
+    easing: 'ease-in-out'
+  });
+</script>
+
+</body>
+</html>
